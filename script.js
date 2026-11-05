@@ -23,8 +23,18 @@ document.addEventListener("DOMContentLoaded", () => {
         expenseList.innerHTML = "";
         expenses.forEach((expense, index) => {
             const li = document.createElement("li");
-            li.innerHTML = `${expense.category}: ${expense.amount}€ - ${expense.description} 
-                <button class="delete-btn" data-index="${index}">X</button>`;
+
+            // textContent (not innerHTML) so user input is never parsed as HTML
+            const text = document.createElement("span");
+            text.textContent = `${expense.category}: ${expense.amount.toFixed(2)} € – ${expense.description}`;
+
+            const deleteBtn = document.createElement("button");
+            deleteBtn.className = "delete-btn";
+            deleteBtn.dataset.index = index;
+            deleteBtn.setAttribute("aria-label", `Delete ${expense.description}`);
+            deleteBtn.textContent = "✕";
+
+            li.append(text, deleteBtn);
             expenseList.appendChild(li);
         });
         updateTotal();

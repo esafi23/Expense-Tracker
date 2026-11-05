@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Expense Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,7 +14,7 @@
         
         <!-- Expense Input Form -->
         <form id="expense-form">
-            <input type="number" id="amount" placeholder="Enter amount (€)" required>
+            <input type="number" id="amount" placeholder="Enter amount (€)" step="0.01" min="0.01" required>
             <input type="text" id="description" placeholder="Description" required>
             <select id="category">
                 <option value="Food">Food</option>

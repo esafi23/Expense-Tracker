@@ -1,4 +1,8 @@
 /* General Styles */
+*, *::before, *::after {
+    box-sizing: border-box; /* keeps inputs inside the card */
+}
+
 body {
     font-family: 'Poppins', sans-serif;
     background: linear-gradient(to right, #6a11cb, #2575fc);
@@ -9,7 +13,8 @@ body {
 }
 
 .container {
-    width: 400px;
+    width: calc(100% - 32px);
+    max-width: 400px;
     margin: auto;
     background: rgba(255, 255, 255, 0.1);
     padding: 20px;
@@ -77,11 +82,18 @@ li {
 }
 
 /* Delete Button */
+li span {
+    text-align: left;
+}
+
 .delete-btn {
-    background: red;
+    width: auto;
+    flex: 0 0 auto;
+    margin: 0 0 0 12px;
+    background: #e53935;
     color: white;
     border: none;
-    padding: 5px;
+    padding: 6px 12px;
     cursor: pointer;
     border-radius: 3px;
     transition: all 0.3s ease;
