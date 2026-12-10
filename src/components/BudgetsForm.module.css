@@ -1,0 +1,40 @@
+.intro {
+  margin-bottom: 1.25rem;
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+}
+
+.grid {
+  display: grid;
+  gap: 0.625rem;
+  margin-bottom: 1rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 9rem;
+  align-items: center;
+  gap: 1rem;
+}
+
+.row label {
+  font-weight: 600;
+}
+
+.swatch {
+  display: inline-block;
+  width: 0.75rem;
+  height: 0.75rem;
+  margin-right: 0.625rem;
+  border-radius: 3px;
+  vertical-align: -1px;
+}
+
+.row .input {
+  text-align: right;
+}
+
+.save {
+  width: 100%;
+  margin-top: 0.5rem;
+}
