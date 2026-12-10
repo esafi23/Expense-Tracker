@@ -1,0 +1,99 @@
+.page {
+  width: var(--page);
+  min-height: 100dvh;
+  margin-inline: auto;
+  display: grid;
+  align-content: center;
+  gap: 3rem;
+  padding-block: 3rem;
+}
+
+@media (min-width: 52rem) {
+  .page {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 5rem;
+  }
+}
+
+.wordmark {
+  font-size: var(--step-1);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--accent);
+}
+
+.intro h1 {
+  max-width: 14ch;
+  margin-top: 2rem;
+  font-size: var(--step-4);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.lead {
+  max-width: 38ch;
+  margin-top: 1.25rem;
+  color: var(--ink-soft);
+  font-size: var(--step-1);
+  line-height: 1.45;
+}
+
+.demo {
+  margin-top: 2rem;
+  height: 3.25rem;
+  padding: 0 1.75rem;
+  font-size: var(--step-1);
+}
+
+.demoNote {
+  margin-top: 0.75rem;
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+}
+
+.card {
+  padding: 1.75rem;
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.tabs button {
+  margin-bottom: -1px;
+  padding: 0.75rem 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--ink-soft);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tabs button[aria-pressed='true'] {
+  border-bottom-color: var(--ink);
+  color: var(--ink);
+}
+
+.form {
+  display: grid;
+  gap: 1rem;
+}
+
+.hint {
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+}
+
+.notice {
+  padding: 0.75rem;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  font-size: var(--step--1);
+}
